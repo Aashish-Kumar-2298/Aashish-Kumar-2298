@@ -1,16 +1,37 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Aashish-Kumar-2298/Aashish-Kumar-2298** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Aashish Kumar 👋
 
-Here are some ideas to get you started:
+**Building web applications and exploring practical software projects**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[GitHub Profile](https://github.com/Aashish-Kumar-2298) · [Projects](#-featured-projects)
+
+</div>
+
+## About me
+
+I enjoy building web applications that solve everyday problems, from campus services to travel planning. My projects span frontend interfaces, backend APIs, and databases.
+
+- 🌱 Interested in full-stack development and useful, user-focused applications
+- 🛠️ Working with Python, Flask, FastAPI, JavaScript, HTML, CSS, and SQL
+- 💬 Happy to discuss web development and project ideas
+
+## 🚀 Featured projects
+
+| Project | What it does |
+| --- | --- |
+| [Smart Campus](https://github.com/Aashish-Kumar-2298/smart-campus-platform) | A campus platform with a web interface, FastAPI backend, and student, faculty, and administrator accounts. |
+| [Safarnama](https://github.com/Aashish-Kumar-2298/Safarnama) | An Indian railway journey planner with route recommendations and interactive maps. |
+| [TraceBack](https://github.com/Aashish-Kumar-2298/TraceBack---Lost-and-Found) | A campus lost-and-found app that suggests matches between lost and found reports. |
+
+## 🧰 Technologies
+
+`Python` · `JavaScript` · `HTML` · `CSS` · `Flask` · `FastAPI` · `SQLite` · `SQL` · `Git`
+
+## 📫 Connect
+
+Find me on [GitHub](https://github.com/Aashish-Kumar-2298) and explore my repositories.
+
+---
+
+<div align="center">Thanks for visiting! ✨</div>

@@ -20,6 +20,7 @@ I enjoy building web applications that solve everyday problems, from campus serv
 
 | Project | What it does |
 | --- | --- |
+| [Sequence_Zero_Aegis](https://github.com/Aashish-Kumar-2298/Sequence_Zero_Aegis) | Aegis, a ByteXL Hackathon project. |
 | [Sequence_Zero](https://github.com/Aashish-Kumar-2298/Sequence_Zero) | Personal project · private repository. |
 | [Smart Campus](https://github.com/Aashish-Kumar-2298/smart-campus-platform) | A campus platform with a web interface, FastAPI backend, and student, faculty, and administrator accounts. |
 | [Safarnama](https://github.com/Aashish-Kumar-2298/Safarnama) | An Indian railway journey planner with route recommendations and interactive maps. |

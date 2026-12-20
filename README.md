@@ -10,6 +10,8 @@
 
 ## About me
 
+Featured ByteXL Hackathon project — [Sequence_Zero_Aegis](https://github.com/Aashish-Kumar-2298/Sequence_Zero_Aegis).
+
 I enjoy building web applications that solve everyday problems, from campus services to travel planning. My projects span frontend interfaces, backend APIs, and databases.
 
 - 🌱 Interested in full-stack development and useful, user-focused applications

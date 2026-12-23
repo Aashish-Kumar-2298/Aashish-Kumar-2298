@@ -2,40 +2,51 @@
 
 # Hi, I'm Aashish Kumar 👋
 
-**Building web applications and exploring practical software projects**
+**Software Developer · Web Applications · AI Projects**
 
-[GitHub Profile](https://github.com/Aashish-Kumar-2298) · [Projects](#-featured-projects)
+I enjoy turning everyday problems into useful software.
+
+[Explore my projects](#featured-projects) · [Technologies](#technologies)
 
 </div>
 
 ## About me
 
-Featured ByteXL Hackathon project — [Sequence_Zero_Aegis](https://github.com/Aashish-Kumar-2298/Sequence_Zero_Aegis).
+I build web applications ranging from campus services to travel planners. I enjoy working on interfaces, backend APIs, and databases, and I'm always looking for ways to improve my skills.
 
-I enjoy building web applications that solve everyday problems, from campus services to travel planning. My projects span frontend interfaces, backend APIs, and databases.
+- 🌱 Exploring new tools and building practical applications
+- 🛠️ Working with Python, JavaScript, and SQL
+- 💬 Open to discussing web development and project ideas
+- 🏆 Featured ByteXL Hackathon project [Sequence_Zero_Aegis](https://github.com/Aashish-Kumar-2298/Sequence_Zero_Aegis)
 
-- 🌱 Interested in full-stack development and useful, user-focused applications
-- 🛠️ Working with Python, Flask, FastAPI, JavaScript, HTML, CSS, and SQL
-- 💬 Happy to discuss web development and project ideas
+## Featured projects
 
-## 🚀 Featured projects
-
-| Project | What it does |
+| Project | Overview |
 | --- | --- |
 | [Sequence_Zero_Aegis](https://github.com/Aashish-Kumar-2298/Sequence_Zero_Aegis) | Aegis, a ByteXL Hackathon project. |
 | [Sequence_Zero](https://github.com/Aashish-Kumar-2298/Sequence_Zero) | Personal project · private repository. |
-| [Smart Campus](https://github.com/Aashish-Kumar-2298/smart-campus-platform) | A campus platform with a web interface, FastAPI backend, and student, faculty, and administrator accounts. |
+| [Smart Campus](https://github.com/Aashish-Kumar-2298/smart-campus-platform) | A campus web platform with student, faculty, and administrator accounts. |
 | [Safarnama](https://github.com/Aashish-Kumar-2298/Safarnama) | An Indian railway journey planner with route recommendations and interactive maps. |
-| [TraceBack](https://github.com/Aashish-Kumar-2298/TraceBack---Lost-and-Found) | A campus lost-and-found app that suggests matches between lost and found reports. |
+| [TraceBack](https://github.com/Aashish-Kumar-2298/TraceBack---Lost-and-Found) | A campus lost-and-found app that suggests matches between reports. |
 
-## 🧰 Technologies
+## Technologies
 
-`Python` · `JavaScript` · `HTML` · `CSS` · `Flask` · `FastAPI` · `SQLite` · `SQL` · `Git`
+**Languages**
 
-## 📫 Connect
+`Python` · `JavaScript` · `HTML` · `CSS` · `SQL`
 
-Find me on [GitHub](https://github.com/Aashish-Kumar-2298) and explore my repositories.
+**Frameworks and tools**
+
+`Flask` · `FastAPI` · `SQLite` · `Git`
+
+## Connect
+
+Find my projects and updates on [GitHub](https://github.com/Aashish-Kumar-2298).
 
 ---
 
-<div align="center">Thanks for visiting! ✨</div>
+<div align="center">
+
+Thanks for visiting my profile! ✨
+
+</div>

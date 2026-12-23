@@ -17,14 +17,12 @@ I build web applications ranging from campus services to travel planners. I enjo
 - 🌱 Exploring new tools and building practical applications
 - 🛠️ Working with Python, JavaScript, and SQL
 - 💬 Open to discussing web development and project ideas
-- 🏆 Featured ByteXL Hackathon project [Sequence_Zero_Aegis](https://github.com/Aashish-Kumar-2298/Sequence_Zero_Aegis)
 
 ## Featured projects
 
 | Project | Overview |
 | --- | --- |
-| [Sequence_Zero_Aegis](https://github.com/Aashish-Kumar-2298/Sequence_Zero_Aegis) | Aegis, a ByteXL Hackathon project. |
-| [Sequence_Zero](https://github.com/Aashish-Kumar-2298/Sequence_Zero) | Personal project · private repository. |
+| [Aegis](https://github.com/Aashish-Kumar-2298/Sequence_Zero_Aegis) | A project from the ByteXL Hackathon. |
 | [Smart Campus](https://github.com/Aashish-Kumar-2298/smart-campus-platform) | A campus web platform with student, faculty, and administrator accounts. |
 | [Safarnama](https://github.com/Aashish-Kumar-2298/Safarnama) | An Indian railway journey planner with route recommendations and interactive maps. |
 | [TraceBack](https://github.com/Aashish-Kumar-2298/TraceBack---Lost-and-Found) | A campus lost-and-found app that suggests matches between reports. |

@@ -22,6 +22,7 @@ I build web applications ranging from campus services to travel planners. I enjo
 
 | Project | Overview |
 | --- | --- |
+| [Roomsetu Reimagined](https://github.com/Aashish-Kumar-2298/Roomsetu_Reimagined) | Project repository. |
 | [Aegis](https://github.com/Aashish-Kumar-2298/Sequence_Zero_Aegis) | A project from the ByteXL Hackathon. |
 | [Smart Campus](https://github.com/Aashish-Kumar-2298/smart-campus-platform) | A campus web platform with student, faculty, and administrator accounts. |
 | [Safarnama](https://github.com/Aashish-Kumar-2298/Safarnama) | An Indian railway journey planner with route recommendations and interactive maps. |
